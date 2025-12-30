@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Simple SaaS — Clean UI</title>
+  <meta name="description" content="A small, responsive SaaS landing page demo">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="bg-anim" aria-hidden="true"></div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#">SaaS<span class="accent">.</span></a>
+      <!-- CSS-only nav toggle -->
+      <input type="checkbox" id="navToggle" aria-hidden="true">
+      <label for="navToggle" class="nav-toggle" aria-hidden="true">☰</label>
+      <nav id="nav" class="nav">
+        <a href="#features">Features</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <h1 class="hero-title">Build faster. Scale smarter.</h1>
+          <p class="lead">A tiny SaaS template with clear messaging, responsive layout and subtle motion.</p>
+          <ul class="features-inline" aria-hidden="true">
+            <li class="ic-speed">Sub-second APIs</li>
+            <li class="ic-lock">Enterprise security</li>
+            <li class="ic-scale">Auto scale</li>
+          </ul>
+          <p class="hero-cta">
+            <a class="btn primary" href="#pricing">Get started</a>
+            <a class="btn ghost" href="#contact">Request demo</a>
+          </p>
+        </div>
+        <aside class="card feature-card">
+          <h3>30-day free trial</h3>
+          <p>No credit card. Easy onboarding. Pay only when you love it.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section id="testimonials" class="container" aria-label="Testimonials">
+      <div class="card testimonial">
+        <p>“This tiny template helped our team prototype rapidly — beautiful and fast.”</p>
+        <footer class="muted">— Maya, Product</footer>
+      </div>
+    </section>
+
+    <section id="features" class="container features">
+      <h2 class="section-title">Features</h2>
+      <!-- CSS-only tabs -->
+      <div class="tabs">
+        <input type="radio" name="tab" id="tab1" checked>
+        <input type="radio" name="tab" id="tab2">
+        <input type="radio" name="tab" id="tab3">
+        <div class="tab-labels">
+          <label for="tab1">Reliable</label>
+          <label for="tab2">Secure</label>
+          <label for="tab3">Fast</label>
+        </div>
+        <div class="tab-panels">
+          <div class="panel" id="panel1">
+            <h4>Reliable</h4>
+            <p>99.9% uptime, multi-region failover and CDN edge delivery.</p>
+          </div>
+          <div class="panel" id="panel2">
+            <h4>Secure</h4>
+            <p>Encryption, SSO, compliance and fine-grained access controls.</p>
+          </div>
+          <div class="panel" id="panel3">
+            <h4>Fast</h4>
+            <p>Optimized APIs, caching and compact payloads for snappy UX.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing" class="container pricing">
+      <h2 class="section-title">Pricing</h2>
+      <div class="grid cols-3">
+        <div class="card">
+          <h3>Basic</h3>
+          <p class="price">Free</p>
+          <ul>
+            <li>1 project</li>
+            <li>Email support</li>
+          </ul>
+          <a class="btn" href="#contact">Choose</a>
+        </div>
+        <div class="card popular">
+          <h3>Pro</h3>
+          <p class="price">$12/mo</p>
+          <ul>
+            <li>Unlimited projects</li>
+            <li>Priority support</li>
+          </ul>
+          <a class="btn primary" href="#contact">Choose</a>
+        </div>
+        <div class="card">
+          <h3>Enterprise</h3>
+          <p class="price">Custom</p>
+          <ul>
+            <li>SLA &amp; onboarding</li>
+            <li>Dedicated support</li>
+          </ul>
+          <a class="btn" href="#contact">Contact us</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="container contact">
+      <h2 class="section-title">Contact</h2>
+      <form class="contact-form" action="mailto:hello@example.com" method="post" enctype="text/plain">
+        <input name="name" placeholder="Your name" required>
+        <input name="email" type="email" placeholder="Email" required>
+        <textarea name="message" rows="4" placeholder="How can we help?" required></textarea>
+        <div class="form-actions">
+          <button type="submit" class="btn primary">Send message</button>
+          <span class="muted">Or email us at hello@example.com</span>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <small>&copy; 2025 SaaS. All rights reserved.</small>
+      <nav class="footer-nav">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
